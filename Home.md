@@ -7,8 +7,8 @@ The project is set to build to the trunk folder on the gh-pages branch.
 
 For a stable build:
 1. in `package.json`:
-  - update the version number
-  - change the `homepage` to refer to `dwv-react/demo/stable`
+   - update the version number
+   - change the `homepage` to refer to `dwv-react/demo/stable`
 1. commit and push the changes
 1. create a github release with a tag equal to the version
 1. run `yarn run build` in the root folder, the build is in the `build folder`
