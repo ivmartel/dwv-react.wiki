@@ -26,3 +26,5 @@ Post steps:
    - update the version number
    - change the `homepage` to refer to `dwv-react/demo/trunk`
 1. commit and push (`master` branch)
+
+:warning: Decoders are copied in the public folder, if they are updated in dwv they should also be updated here...
