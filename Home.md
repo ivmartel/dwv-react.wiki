@@ -13,7 +13,7 @@ These are the steps needed to create a release.
 ### :rocket: Create build and publish
 1. create the github release (this will trigger the CI and create the stable build on the `gh-pages` branch)
 1. checkout the `gh-pages` branch
-1. zip the the `demo/stable` folder and add it to the release assets
+1. zip the `demo/stable` folder and add it to the release assets
 
 ### :construction: Post steps
 1. checkout the `master` branch
