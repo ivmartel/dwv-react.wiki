@@ -6,18 +6,23 @@ For now the wiki is used to store unordered notes...
 These are the steps needed to create a release.
 
 ### :construction: Prepare
-1. checkout the `master` branch
+1. checkout `master`: `git checkout master`
+1. update: `git pull`
 1. update the version number in `package.json`
-1. commit and push to `master`
+1. commit: `git commit -a -m 'Release v#.#.#'`
+1. push: 'git push origin master`
 
 ### :rocket: Create build and publish
-1. create the github release (this will trigger the CI and create the stable build on the `gh-pages` branch)
-1. checkout the `gh-pages` branch
+1. create a github release with the 'v#.#.#' tag on `master` 
+(this will trigger the CI and create the stable build on the `gh-pages` branch
+1. checkout `gh-pages`: `git checkout gh-pages`
+1. update: `git pull`
 1. zip the `demo/stable` folder and add it to the release assets
 
 ### :construction: Post steps
-1. checkout the `master` branch
+1. checkout `master`: `git checkout master`
 1. update the version number in `package.json`
-1. commit and push to `master`
+1. commit: `git commit -a -m 'Bump version to v#.#.#-beta.0'`
+1. push: 'git push origin master`
 
 :warning: Decoders are copied in the public folder, if they are updated in dwv they should also be updated here...
