@@ -8,7 +8,7 @@ These are the steps needed to create a release.
 ### :construction: Prepare
 1. checkout `master`: `git checkout master`
 1. update: `git pull`
-1. update the version number in `package.json`
+1. update the version number to '#.#.#' in `package.json`
 1. commit: `git commit -a -m 'Release v#.#.#'`
 1. push: 'git push origin master`
 
@@ -21,7 +21,7 @@ These are the steps needed to create a release.
 
 ### :construction: Post steps
 1. checkout `master`: `git checkout master`
-1. update the version number in `package.json`
+1. update the version number to '#.#.#-beta.0' in `package.json`
 1. commit: `git commit -a -m 'Bump version to v#.#.#-beta.0'`
 1. push: 'git push origin master`
 
