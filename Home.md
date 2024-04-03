@@ -13,7 +13,7 @@ These are the steps needed to create a release.
 1. push: `git push origin main`
 
 ### :rocket: Create Github release and publish demo
-1. create a github release with the 'v#.#.#' tag on `master` 
+1. create a github release with the 'v#.#.#' tag on `main` 
 (this will trigger the CI and create the stable build on the `gh-pages` branch
 1. checkout `gh-pages`: `git checkout gh-pages`
 1. update: `git pull`
