@@ -5,12 +5,12 @@ For now the wiki is used to store unordered notes...
 ## Release
 These are the steps needed to create a release.
 
-### :construction: Prepare Master
-1. checkout `master`: `git checkout master`
+### :construction: Prepare Main branch
+1. checkout `main`: `git checkout main`
 1. update: `git pull`
 1. update the version number to '#.#.#' in `package.json`
 1. commit: `git commit -a -m 'Release v#.#.#'`
-1. push: `git push origin master`
+1. push: `git push origin main`
 
 ### :rocket: Create Github release and publish demo
 1. create a github release with the 'v#.#.#' tag on `master` 
@@ -20,9 +20,9 @@ These are the steps needed to create a release.
 1. zip the `demo/stable` folder and add it to the release assets
 
 ### :construction: Post steps
-1. checkout `master`: `git checkout master`
+1. checkout `main`: `git checkout main`
 1. update the version number to '#.#.#-beta.0' in `package.json`
 1. commit: `git commit -a -m 'Bump version to v#.#.#-beta.0'`
-1. push: `git push origin master`
+1. push: `git push origin main`
 
 :warning: Decoders are copied in the public folder, if they are updated in dwv they should also be updated here...
