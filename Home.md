@@ -22,5 +22,3 @@ These are the steps needed to create a release.
 1. update the version number to '#.#.#-beta.0' in `package.json`
 1. commit: `git commit -a -m 'Bump version to v#.#.#-beta.0'`
 1. push: `git push origin main`
-
-:warning: Decoders are copied in the public folder, if they are updated in dwv they should also be updated here...
