@@ -12,12 +12,10 @@ These are the steps needed to create a release.
 1. commit: `git commit -a -m 'Release v#.#.#'`
 1. push: `git push origin main`
 
-### :rocket: Create Github release and publish demo
+### :rocket: Create Github release and publish
 1. create a github release with the 'v#.#.#' tag on `main` 
 (this will trigger the CI and create the stable build on the `gh-pages` branch
-1. checkout `gh-pages`: `git checkout gh-pages`
-1. update: `git pull`
-1. zip the `demo/stable` folder and add it to the release assets
+1. publish to npm: `npm publish`
 
 ### :construction: Post steps
 1. checkout `main`: `git checkout main`
